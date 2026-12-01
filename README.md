@@ -126,6 +126,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0234-palindrome-linked-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0876-middle-of-the-linked-list) |
+| [1768-merge-strings-alternately](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1768-merge-strings-alternately) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
 |  |
@@ -183,6 +184,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0020-valid-parentheses](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0125-valid-palindrome) |
+| [1768-merge-strings-alternately](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1768-merge-strings-alternately) |
 ## Bracket Sequences
 |  |
 | ------- |
