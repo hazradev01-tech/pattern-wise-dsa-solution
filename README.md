@@ -98,11 +98,13 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0217-contains-duplicate](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0645-set-mismatch) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
@@ -112,6 +114,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0217-contains-duplicate](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
+| [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
@@ -184,6 +187,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0020-valid-parentheses](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0125-valid-palindrome) |
+| [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [1768-merge-strings-alternately](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1768-merge-strings-alternately) |
 ## Bracket Sequences
 |  |
