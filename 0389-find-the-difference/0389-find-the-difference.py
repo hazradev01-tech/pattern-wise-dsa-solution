@@ -16,5 +16,5 @@ class Solution(object):
                 return sorted_t[j]
             i+=1
             j+=1
-        return sorted_t[-1]
+        return sorted_t[-1] #O(nlogn) time complexity
          
