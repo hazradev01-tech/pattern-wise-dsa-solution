@@ -35,6 +35,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0189-rotate-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Array
 |  |
 | ------- |
