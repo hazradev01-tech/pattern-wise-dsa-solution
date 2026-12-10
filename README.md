@@ -123,6 +123,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0015-3sum](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0142-linked-list-cycle-ii) |
@@ -186,6 +187,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0020-valid-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0125-valid-palindrome) |
@@ -211,4 +213,20 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
