@@ -31,6 +31,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0007-reverse-integer](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0258-add-digits) |
@@ -49,6 +50,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0049-group-anagrams](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0073-set-matrix-zeroes) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
