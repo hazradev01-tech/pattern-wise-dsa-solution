@@ -41,6 +41,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0033-search-in-rotated-sorted-array) |
@@ -122,6 +123,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -235,4 +237,8 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
