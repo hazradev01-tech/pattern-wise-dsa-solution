@@ -198,6 +198,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0125-valid-palindrome](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0125-valid-palindrome) |
 | [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [0459-repeated-substring-pattern](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0459-repeated-substring-pattern) |
+| [0709-to-lower-case](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0709-to-lower-case) |
 | [1768-merge-strings-alternately](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1768-merge-strings-alternately) |
 ## Bracket Sequences
 |  |
