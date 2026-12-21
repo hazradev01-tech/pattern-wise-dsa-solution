@@ -36,6 +36,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0189-rotate-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Array
 |  |
@@ -66,6 +67,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0485-max-consecutive-ones](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0645-set-mismatch) |
 | [0896-monotonic-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0896-monotonic-array) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1470-shuffle-the-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -243,4 +245,8 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0011-container-with-most-water) |
+## Geometry
+|  |
+| ------- |
+| [1232-check-if-it-is-a-straight-line](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1232-check-if-it-is-a-straight-line) |
 <!---LeetCode Topics End-->
