@@ -36,6 +36,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0189-rotate-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
+| [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Array
@@ -67,6 +68,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0485-max-consecutive-ones](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0645-set-mismatch) |
 | [0896-monotonic-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0896-monotonic-array) |
+| [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1470-shuffle-the-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/1929-concatenation-of-array) |
@@ -123,6 +125,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/hazradev01-tech/basic_math_logic_code-leetcode/tree/master/0645-set-mismatch) |
+| [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -245,8 +248,17 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0011-container-with-most-water) |
+| [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
 ## Geometry
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/1232-check-if-it-is-a-straight-line) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
