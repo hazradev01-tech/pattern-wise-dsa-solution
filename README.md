@@ -105,6 +105,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0141-linked-list-cycle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
@@ -121,6 +122,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0015-3sum](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
@@ -201,6 +203,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0049-group-anagrams](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0389-find-the-difference) |
 | [0459-repeated-substring-pattern](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0459-repeated-substring-pattern) |
 | [0709-to-lower-case](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0709-to-lower-case) |
