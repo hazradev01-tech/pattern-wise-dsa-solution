@@ -62,6 +62,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0347-top-k-frequent-elements) |
@@ -264,4 +265,8 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0976-largest-perimeter-triangle) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
