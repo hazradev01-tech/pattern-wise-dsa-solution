@@ -174,6 +174,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0206-reverse-linked-list) |
@@ -184,6 +185,7 @@ Welcome to my DSA repository! This space serves as a log for my daily problem-so
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/hazradev01-tech/pattern-wise-dsa-solution/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
